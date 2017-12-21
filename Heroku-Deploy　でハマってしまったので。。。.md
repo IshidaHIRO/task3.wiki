@@ -24,6 +24,6 @@ $ heroku create
 ### Herokuにアプリをデプロイする
 (master)$ git push heroku master
 
-#Herokuでマイグレーションする #  
+### Herokuでマイグレーションする
 $ heroku run rake db:migrate
  
